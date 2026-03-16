@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+}
+body{
+    background-color: rgb(225, 225, 225);
+}
+header {
+    background-color: #685a5a;
+    color: white;
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    height: 10dvh;
+    min-height: 70px;
+
+    h1{
+        font-family: "Roboto Slab", serif;
+        font-optical-sizing: auto;
+        font-weight: normal;
+        font-style: normal;
+    }
+
+    p{
+        font-style: italic;
+    }
+
+
+}
+
+nav{
+    background-color: #554a4a;
+    width: 100%;
+    height: 5dvh;
+    float: left;
+    min-height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+
+    .nav-box{
+        margin: 10px;
+        margin-left: 15px;
+        margin-right: 15px;
+        background-color: #685a5a;
+        width: 90px;
+        height: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        border-radius: 5px;
+        box-shadow: 0px 3px 5px 1px #2e2e2e;
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-style: italic;
+        }
+
+    }
+}
+
